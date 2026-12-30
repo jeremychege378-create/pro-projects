@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Converter</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="box">
+            <h1>Currency to Ksh</h1>
+            <p id="live">Loading live rate...</p>
+            <select id="currency">
+                <option value="130.10">USD - Dollars</option>
+                <option value="139.46">EUR - Euros</option>
+                <option value="166.84">GBP - Pounds</option>
+            </select>
+            <input id="usd" type="number" placeholder="Andika amount">
+            <button onclick="badilisha()">Badilisha</button>
+            <h2 id="jibu">Ksh 0</h2>
+            <hr>
+            <input id="ksh" type="number" placeholder="Andika Ksh">
+            <button onclick="rudisha()">Badilisha to Currency</button>
+            <h2 id="jibu2">0</h2>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
